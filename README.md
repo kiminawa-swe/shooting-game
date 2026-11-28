@@ -28,6 +28,9 @@ A 2D top-down shooting game built with C++ and SFML.
 
 GAMEPLAY 
 
+<img width="394" height="292" alt="image" src="https://github.com/user-attachments/assets/fa7405c2-1eff-4f8b-ac1a-bb36f627ebee" />
+
+
 
 
 
