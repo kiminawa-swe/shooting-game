@@ -1,6 +1,6 @@
 #include "game.h"
 #include <cmath>
-#include < cstdlib >
+#include <cstdlib>
 #include<algorithm>//to use remove_if
 #include <iostream>
 
